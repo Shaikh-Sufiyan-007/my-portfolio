@@ -1,0 +1,122 @@
+{
+  "personal": {
+    "name": "Jane Smith",
+    "title": "Frontend Developer & UI/UX Designer",
+    "bio": "Creative frontend developer passionate about crafting beautiful, user-friendly web experiences. I combine technical expertise with design thinking to build products people love.",
+    "location": "Austin, TX",
+    "experience": "5+ years",
+    "image": "https://via.placeholder.com/200"
+  },
+  "about": {
+    "description": "I'm a frontend developer with a strong design background, specializing in React and modern web technologies. My approach combines technical excellence with user-centered design principles. I believe great products are built at the intersection of beautiful design and clean code.",
+    "highlights": [
+      "5+ years building responsive web applications",
+      "Led redesign of 3 major product launches",
+      "Mentored 10+ junior developers",
+      "Speaker at 2 tech conferences"
+    ]
+  },
+  "skills": {
+    "Frontend": [
+      "React.js",
+      "Vue.js",
+      "TypeScript",
+      "HTML5 & CSS3",
+      "Sass/SCSS",
+      "Tailwind CSS",
+      "Styled Components",
+      "Webpack"
+    ],
+    "Design": [
+      "Figma",
+      "Adobe XD",
+      "Sketch",
+      "UI/UX Design",
+      "Prototyping",
+      "Design Systems",
+      "Responsive Design",
+      "Accessibility"
+    ],
+    "Tools": [
+      "Git & GitHub",
+      "VS Code",
+      "Chrome DevTools",
+      "Jira",
+      "Storybook",
+      "Jest",
+      "Cypress",
+      "npm/yarn"
+    ],
+    "Soft Skills": [
+      "Creative Problem Solving",
+      "User Empathy",
+      "Cross-functional Collaboration",
+      "Presentation Skills",
+      "Mentorship"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Master of Human-Computer Interaction",
+      "college": "Carnegie Mellon University",
+      "year": "2016 - 2018",
+      "percentage": "3.9 GPA"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "college": "University of Texas at Austin",
+      "year": "2012 - 2016",
+      "percentage": "3.7 GPA"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Design System Library",
+      "description": "Built a comprehensive design system library used across 15+ products. Includes 50+ reusable components, documentation, and accessibility guidelines. Reduced development time by 40%.",
+      "techStack": ["React", "TypeScript", "Storybook", "Styled Components", "Figma"],
+      "github": "https://github.com/janesmith/design-system",
+      "liveDemo": "https://design-system-demo.com",
+      "image": "https://via.placeholder.com/400x250"
+    },
+    {
+      "id": 2,
+      "name": "Fitness Tracking App",
+      "description": "Mobile-first fitness application with workout tracking, progress visualization, and social features. Achieved 50K+ active users within 6 months of launch.",
+      "techStack": ["React", "Redux", "Firebase", "Chart.js", "PWA"],
+      "github": "https://github.com/janesmith/fitness-tracker",
+      "liveDemo": "https://fitness-app-demo.com",
+      "image": "https://via.placeholder.com/400x250"
+    },
+    {
+      "id": 3,
+      "name": "Recipe Discovery Platform",
+      "description": "Interactive recipe platform with advanced search, meal planning, and grocery list features. Integrated with multiple recipe APIs and includes user-generated content.",
+      "techStack": ["Vue.js", "Vuex", "Node.js", "MongoDB", "Algolia"],
+      "github": "https://github.com/janesmith/recipe-platform",
+      "liveDemo": "https://recipe-demo.com",
+      "image": "https://via.placeholder.com/400x250"
+    },
+    {
+      "id": 4,
+      "name": "Portfolio Generator",
+      "description": "SaaS tool that helps developers create beautiful portfolio websites without coding. Features drag-and-drop builder, templates, and one-click deployment.",
+      "techStack": ["React", "Next.js", "Tailwind CSS", "Vercel", "Stripe"],
+      "github": "https://github.com/janesmith/portfolio-generator",
+      "liveDemo": "https://portfolio-gen.com",
+      "image": "https://via.placeholder.com/400x250"
+    }
+  ],
+  "contact": {
+    "email": "jane.smith@example.com",
+    "phone": "+1 (512) 555-0123",
+    "linkedin": "https://linkedin.com/in/janesmith",
+    "github": "https://github.com/janesmith",
+    "twitter": "https://twitter.com/janesmith"
+  },
+  "theme": {
+    "primaryColor": "#8b5cf6",
+    "secondaryColor": "#ec4899",
+    "accentColor": "#f59e0b"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "personal": {
+    "name": "Shaikh Sufiyan Ali",
+    "title": "MERN Stack Developer",
+    "bio": "Passionate MERN stack developer with strong understanding of React.js, Node.js, and MongoDB. I love building real-world web applications and continuously improving my problem-solving skills.",
+    "location": "Datta Nagar, Jalgaon",
+    "experience": "Fresher",
+    "image": "https://raw.githubusercontent.com/Shaikh-Sufiyan-007/SmartAiBot/refs/heads/main/public/IMG_20230919_193504_648.jpg"
+  },
+  "about": {
+    "description": "I am a self-driven MERN stack developer who has been learning and building web applications for the past two years. I understand core concepts well and am focused on gaining more hands-on project experience to become industry-ready. I enjoy solving real-world problems through code and continuously upgrading my skills.",
+    "highlights": [
+      "Strong fundamentals in MERN stack",
+      "Built multiple academic and practice projects",
+      "Good understanding of JavaScript and React concepts",
+      "Quick learner with a problem-solving mindset"
+    ]
+  },
+  "skills": {
+    "Frontend": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "HTML5 & CSS3",
+      "Tailwind CSS",
+      "Material-UI",
+      "Bootstrap"
+    ],
+    "Backend": ["Node.js", "Express.js", "REST APIs", "MongoDB", "MySQL"],
+    "Tools & Technologies": ["Git & GitHub", "VS Code", "Postman", "NPM"],
+    "Soft Skills": [
+      "Problem Solving",
+      "Team Collaboration",
+      "Communication",
+      "Time Management"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications",
+      "college": "GH raisoni college of engineering and management, jalgaon",
+      "year": "2023 - 2026",
+      "percentage": "8.48 CGPA"
+    },
+    {
+      "degree": "High School - Science Stream",
+      "college": "HNMC High School, Jalgaon",
+      "year": "2021 - 2023",
+      "percentage": "72.33%"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Academic Evaluation Tracker - Student Performance Management System",
+      "description": "A full-stack MERN application designed to track and evaluate student academic performance through structured assessments and real-time analytics. The system provides role-based access for Admin, Teacher, and Student, enabling secure management of subjects, evaluations, and performance records. Optimized backend data retrieval and frontend state management to enhance overall application performance, with a responsive UI built using React.js and Material UI.",
+      "techStack": [
+        "React",
+        "Material UI",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "REST APIs"
+      ],
+      "github": "https://github.com/Shaikh-Sufiyan-007/Academic_Tracker",
+      "liveDemo": "",
+      "image": "https://raw.githubusercontent.com/Shaikh-Sufiyan-007/SmartAiBot/refs/heads/main/public/Gemini_Generated_Image_sdj90vsdj90vsdj9.png"
+    },
+    {
+      "id": 2,
+      "name": "Expense Tracker - Personal Finance Management System",
+      "description": "A full-stack MERN application built to track, manage, and analyze personal income and expenses. Implemented REST APIs for transactions, expense categorization, and user data management. Developed categorized expense tracking with real-time data synchronization for consistency. Created interactive dashboards using Recharts to visualize spending trends, category-wise distribution, and financial summaries. Optimized backend queries and frontend state handling to improve performance and data retrieval speed.",
+      "techStack": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs",
+        "Recharts"
+      ],
+      "github": "https://github.com/Shaikh-Sufiyan-007/Expense_Tracker",
+      "liveDemo": "",
+      "image": "https://raw.githubusercontent.com/Shaikh-Sufiyan-007/SmartAiBot/refs/heads/main/public/Gemini_Generated_Image_cmv55dcmv55dcmv5.png"
+    },
+    {
+      "id": 3,
+      "name": "Car Rental System - Vehicle Booking Platform",
+      "description": "A full-stack MERN application for booking and managing rental vehicles. Users can browse available cars, check real-time availability, make bookings, and manage reservations. Implemented REST APIs for vehicle listings, bookings, and user data management. Developed an admin panel to control vehicles, bookings, and users, ensuring smooth inventory and workflow management.",
+      "techStack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs"
+      ],
+      "github": "https://github.com/Shaikh-Sufiyan-007/CARRENTAL",
+      "liveDemo": "",
+      "image": "https://raw.githubusercontent.com/Shaikh-Sufiyan-007/SmartAiBot/refs/heads/main/public/Gemini_Generated_Image_s8gtuks8gtuks8gt.png"
+    },
+    {
+      "id": 4,
+      "name": "MERN Blog App - Content Publishing Platform",
+      "description": "A full-stack MERN blog application that allows users to create, edit, delete, and manage blog posts with secure authentication. Implemented REST APIs for post management and user handling. Designed a clean and responsive interface for seamless content publishing and reading experience, demonstrating core CRUD operations and full-stack integration.",
+      "techStack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs"
+      ],
+      "github": "https://github.com/Shaikh-Sufiyan-007/Mern-Blog-App",
+      "liveDemo": "",
+      "image": "https://via.placeholder.com/400x250"
+    }
+  ],
+  "contact": {
+    "email": "sufiyanmushtaque@gmail.com",
+    "phone": "+91 937-146-1705",
+    "linkedin": "https://www.linkedin.com/in/shaikhsufiyanali/",
+    "github": "https://github.com/Shaikh-Sufiyan-007/"
+  },
+  "theme": {
+    "primaryColor": "#6366f1",
+    "secondaryColor": "#8b5cf6",
+    "accentColor": "#ec4899"
+  }
+}
